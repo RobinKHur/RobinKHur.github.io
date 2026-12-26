@@ -15,18 +15,18 @@ google_analytics: G-6XJVFQY3MF
 
 name: Robin Hur
 description: |
-  I'm a mechanical engineering student at UVA (GPA 3.75, expected May 2027)
-  pursuing hands-on research across computational fluid dynamics, molecular
-  simulations, and closed-loop control systems. My coursework spans statics,
-  thermodynamics, fluid mechanics, dynamics, material science, mechatronics,
-  and computational methods — a foundation I apply daily in lab.
+  I'm a mechanical engineering student at UVA (GPA 3.79, expected May 2027)
+  having contributed hands-on research across computational fluid dynamics, 
+  molecular simulations, and closed-loop control systems. My coursework spans 
+  statics, thermodynamics, fluid mechanics, dynamics, material science, 
+  mechatronics, and computational methods.
 
   I've contributed to projects ranging from bio-inspired underwater robotics
   CFD to NASA- and Lockheed Martin-sponsored aerospace materials testing, and
   I'm a co-author on a pentapeptide self-assembly paper in ACS Biomaterials
   Science & Engineering. I enjoy bridging computation and physical prototyping —
-  whether that means running parallel HPC jobs, designing PID controllers, or
-  building CAD assemblies for competition robots.
+  whether that means running parallel HPC jobs, or building CAD assemblies for 
+  competition robots.
 
 contact:
   email: hur.robinkim@gmail.com
@@ -39,7 +39,7 @@ resume-url: /assets/resume/resume.pdf
 
 tagline:
   role: "Mechanical Engineering"
-  pitch: "CAD & additive manufacturing, HPC computational research (CFD, molecular dynamics), and control systems at UVA"
+  pitch: "CAD & additive manufacturing, HPC computational research (CFD, molecular dynamics) at UVA"
 
 external-links:
   linkedin: robinkhur
