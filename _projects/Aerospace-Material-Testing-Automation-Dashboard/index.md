@@ -13,9 +13,9 @@ skills:
 main-image: ""
 ---
 
-🚀 **Project Overview: Aerospace Material Testing Automation Dashboard**
+**Project Overview: Aerospace Material Testing Automation Dashboard**
 
-Built during my research assistantship in the UVA Department of Materials Science and Engineering, this custom Python desktop application modernizes environmental testing for advanced aerospace materials. The software integrates an industrial Monarch digital temperature/humidity probe with dual Alicat mass-flow controllers to create a fully automated, closed-loop environmental chamber. A PID control algorithm continuously monitors live sensor data and issues micro-adjustments to the gas flow mix, holding relative humidity within ±2% over 20+ hours of continuous testing without human intervention.
+Built during my research assistantship in the UVA Department of Materials Science and Engineering, this custom Python desktop application modernizes environmental testing for advanced aerospace materials. The software integrates an industrial Monarch digital temperature/humidity probe with dual Alicat mass-flow controllers to create a fully automated, closed-loop environmental chamber. A control algorithm continuously monitors live sensor data and issues micro-adjustments to the gas flow mix, holding relative humidity within ±1% over 20+ hours of continuous testing without human intervention.
 
 ## What Is It?
 

@@ -14,4 +14,4 @@ skills:
   - Technical documentation
 main-image: /peptide-vmd.png
 ---
-📄 **[Read Complete Research](https://pubs.acs.org/doi/10.1021/acsbiomaterials.6c00402)**
+**[Read Complete Research](https://pubs.acs.org/doi/10.1021/acsbiomaterials.6c00402)**

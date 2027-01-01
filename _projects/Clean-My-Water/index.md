@@ -12,4 +12,4 @@ skills:
   - Technical documentation
 main-image: /water-filter.png
 ---
-📄 **[Download Complete Technical Report]({{ "/_projects/Clean-My-Water/1020-Report-2025.pdf" | relative_url }})**
+**[Download Complete Technical Report]({{ "/_projects/Clean-My-Water/1020-Report-2025.pdf" | relative_url }})**

@@ -11,4 +11,4 @@ skills:
   - Technical documentation
 main-image: /project-racer.png
 ---
-📄 **[Download Complete Technical Report]({{ "/_projects/Potential-Energy-Propulsion-Racer/MAE2020 - Final Report.pdf" | relative_url }})**
+**[Download Complete Technical Report]({{ "/_projects/Potential-Energy-Propulsion-Racer/MAE2020 - Final Report.pdf" | relative_url }})**
