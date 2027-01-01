@@ -19,9 +19,9 @@
   description: Enclosure housing a planar driver mechanism with clearance checks.
   image: /assets/img/cad/planar-driver-encasing.jpg
 
-- title: TBD
-  description: TBD
-  image: /assets/img/cad/tbd.jpg
+- title: Dual Lens Diopter Adjustment Mechanism
+  description: Designed for an IR thermography setup paired with a FLIR Lepton 3.5 camera.
+  image: /assets/img/cad/diopter.png
 
 - title: TBD
   description: TBD
