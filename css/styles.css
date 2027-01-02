@@ -1083,7 +1083,7 @@ button:focus-visible {
 .home__ascii-art__pre {
   margin: 0;
   font-family: ui-monospace, "SF Mono", Menlo, Consolas, "Courier New", monospace;
-  font-size: clamp(5.4px, calc((100vw - 552px) / 80 * 1.5), 10.2px);
+  font-size: clamp(5.4px, calc((100vw - 552px) / 91 * 1.5), 10.2px);
   line-height: 1.03;
   color: var(--text-color);
   white-space: pre;
