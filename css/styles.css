@@ -1066,3 +1066,47 @@ button:focus-visible {
   .footer__container { padding-inline: 1.5rem; }
 
 }
+
+/*=============== HOME ASCII ART ===============*/
+.home__ascii-art {
+  display: none;
+  position: absolute;
+  top: 2rem;
+  right: 1.5rem;
+  z-index: 0;
+  pointer-events: none;
+  user-select: none;
+  opacity: 0.90;
+}
+
+.home__ascii-art__pre {
+  margin: 0;
+  font-family: ui-monospace, "SF Mono", Menlo, Consolas, "Courier New", monospace;
+  font-size: clamp(3.6px, calc((100vw - 552px) / 80), 6.8px);
+  line-height: 1.03;
+  color: var(--text-color);
+  white-space: pre;
+  text-align: left;
+}
+
+.home__ascii-art__pre .ascii-breast {
+  color: hsl(14, 62%, 44%);
+  color: color-mix(in srgb, var(--first-color) 62%, var(--text-color));
+}
+
+@media screen and (min-width: 768px) {
+  .home__ascii-art {
+    display: block;
+  }
+}
+
+@media screen and (min-width: 1150px) {
+  .home__ascii-art {
+    top: 2.25rem;
+    right: 0;
+  }
+
+  .home__ascii-art__pre {
+    font-size: 6.8px;
+  }
+}
