@@ -1073,7 +1073,7 @@ button:focus-visible {
   position: absolute;
   /* Align the top of the art with the top of the name: the name sits after the container's padding-top (0 here) plus .home__data margin-top (1rem). */
   top: 1rem;
-  right: 1.5rem;
+  right: 0.75rem;
   z-index: 0;
   pointer-events: none;
   user-select: none;
@@ -1095,6 +1095,10 @@ button:focus-visible {
   color: color-mix(in srgb, var(--first-color) 62%, var(--text-color));
 }
 
+.home__ascii-art__pre .ascii-beak {
+  color: hsl(38, 92%, 52%);
+}
+
 @media screen and (min-width: 768px) {
   .home__ascii-art {
     display: block;
@@ -1105,7 +1109,7 @@ button:focus-visible {
   .home__ascii-art {
     /* Name top = container padding-top (3rem) + .home__data margin-top (1rem). */
     top: 4rem;
-    right: 0;
+    right: -0.75rem;
   }
 
   .home__ascii-art__pre {
